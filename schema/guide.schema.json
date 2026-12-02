@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "guide.schema.json",
+  "title": "Guide",
+  "description": "One food guide of a city. The folder name is the guide id.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "contributors"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "name": {
+      "description": "The guide name, for example \"The Misal Guide\".",
+      "$ref": "common.schema.json#/$defs/localisedString"
+    },
+    "summary": {
+      "description": "One sentence about the guide.",
+      "$ref": "common.schema.json#/$defs/localisedString"
+    },
+    "communities": {
+      "description": "The ids of the communities that made this guide. Each id is a folder name in /communities.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "$ref": "common.schema.json#/$defs/slug" }
+    },
+    "contributors": {
+      "description": "The people who added to this guide. The app shows them as one list. Add yourself at the end.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+          "url": {
+            "description": "A public profile link.",
+            "$ref": "common.schema.json#/$defs/url"
+          },
+          "community": {
+            "description": "The id of your community, if you have one.",
+            "$ref": "common.schema.json#/$defs/slug"
+          }
+        }
+      }
+    }
+  }
+}

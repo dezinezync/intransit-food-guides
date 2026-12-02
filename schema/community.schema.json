@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "community.schema.json",
+  "title": "Community",
+  "description": "A Swift community. The folder name is the community id. Put logo.png beside this file, and logo-dark.png if the logo needs a dark variant.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "logoPermission"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "url": { "$ref": "common.schema.json#/$defs/url" },
+    "logoPermission": {
+      "description": "Who gave permission to use the logo, and when. The build does not publish this field.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["grantedBy", "date"],
+      "properties": {
+        "grantedBy": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "$schema": "../../schema/city.schema.json",
+  "region": "Pune",
+  "guides": ["misal"]
+}

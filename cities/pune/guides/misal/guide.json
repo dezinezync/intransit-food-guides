@@ -1,0 +1,7 @@
+{
+  "$schema": "../../../../schema/guide.schema.json",
+  "name": { "en": "The Misal Guide" },
+  "summary": { "en": "Misal places a short walk from a Pune Metro station." },
+  "communities": [],
+  "contributors": []
+}

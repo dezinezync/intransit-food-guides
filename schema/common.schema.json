@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "common.schema.json",
+  "title": "Shared definitions",
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 64
+    },
+    "localisedString": {
+      "description": "Text keyed by locale code. English (\"en\") is required. Other locales are optional, for example \"hi\" or \"mr\".",
+      "type": "object",
+      "required": ["en"],
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^[a-z]{2,3}(-[A-Z][a-z]{3})?(-[A-Z]{2})?$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 400
+      }
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https://",
+      "maxLength": 300
+    }
+  }
+}

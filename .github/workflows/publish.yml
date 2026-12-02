@@ -1,0 +1,56 @@
+name: Publish
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install jsonschema
+
+      - name: Download the private station lookup
+        if: ${{ vars.STATIONS_LOOKUP_KEY != '' }}
+        run: >
+          aws s3 cp
+          "s3://${{ vars.R2_PRIVATE_BUCKET }}/${{ vars.STATIONS_LOOKUP_KEY }}"
+          "$RUNNER_TEMP/stations.json"
+          --endpoint-url "$R2_ENDPOINT" --region auto --only-show-errors
+
+      - name: Build
+        run: |
+          args=(--require-schema)
+          if [ -f "$RUNNER_TEMP/stations.json" ]; then
+            args+=(--stations "$RUNNER_TEMP/stations.json")
+          fi
+          python3 scripts/build.py "${args[@]}"
+
+      - name: Sync to R2
+        run: >
+          aws s3 sync dist/v1
+          "s3://${{ vars.R2_PUBLIC_BUCKET }}/${{ vars.R2_PREFIX }}/v1"
+          --delete --cache-control "public, max-age=14400"
+          --endpoint-url "$R2_ENDPOINT" --region auto
+
+      - name: Remove the station lookup
+        if: ${{ always() }}
+        run: rm -f "$RUNNER_TEMP/stations.json"

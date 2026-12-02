@@ -1,0 +1,9 @@
+{
+  "$schema": "../../../../schema/guide.schema.json",
+  "name": { "en": "The Something Guide" },
+  "summary": { "en": "One sentence about the guide (optional)" },
+  "communities": [],
+  "contributors": [
+    { "name": "Your Name", "url": "https://example.com/you" }
+  ]
+}

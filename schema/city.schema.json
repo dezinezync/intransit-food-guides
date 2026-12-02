@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "city.schema.json",
+  "title": "City",
+  "description": "One InTransit region. The folder name becomes the published file name.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["region", "guides"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "region": {
+      "description": "The InTransit region name, exactly as the app uses it, for example \"Pune\" or \"New Delhi\".",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60
+    },
+    "guides": {
+      "description": "The guide ids, in the order the app shows them. Each id is a folder name in guides/.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "common.schema.json#/$defs/slug" }
+    }
+  }
+}

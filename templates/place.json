@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../../../schema/place.schema.json",
+  "name": "Name on the signboard",
+  "localName": "Name in the local script (optional)",
+  "area": { "en": "Neighbourhood (optional)" },
+  "coordinate": { "latitude": 0.0, "longitude": 0.0 },
+  "stations": [
+    {
+      "name": "Station name, as InTransit shows it",
+      "line": "Line name, as InTransit shows it",
+      "walkMinutes": 5,
+      "walkMetres": 400,
+      "exit": "Gate 1 (optional)"
+    }
+  ],
+  "maps": {
+    "applePlaceID": "REPLACEME",
+    "googlePlaceID": "REPLACEMEXX"
+  },
+  "mustTry": { "en": "What to order" },
+  "note": { "en": "One or two sentences in your own words (optional)" },
+  "diet": ["veg"],
+  "priceBand": 1,
+  "payments": ["cash", "upi"],
+  "lastVerified": "2026-01-01"
+}
