@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../../../schema/place.schema.json",
+  "name": "Prabhat Snacks Centre & Misal",
+  "localName": "प्रभात स्नैक्स सेंटर & मिसाल",
+  "area": {
+    "en": "Pimpri"
+  },
+  "coordinate": {
+    "latitude": 18.62968,
+    "longitude": 73.80277
+  },
+  "stations": [
+    {
+      "name": "PCMC Bhavan",
+      "line": "Purple Line",
+      "walkMinutes": 2,
+      "walkMetres": 110
+    }
+  ],
+  "maps": {
+    "googlePlaceID": "ChIJtaggZkG5wjsRUanHuU4kOYA"
+  },
+  "mustTry": {
+    "en": "Misal"
+  },
+  "lastVerified": "2026-12-30"
+}

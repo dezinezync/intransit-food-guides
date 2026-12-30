@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../../../schema/place.schema.json",
+  "name": "Jogeshwari Misal",
+  "area": { "en": "Dhole Patil Road" },
+  "coordinate": { "latitude": 18.53294, "longitude": 73.87648 },
+  "stations": [
+    {
+      "name": "Ruby Hall Clinic",
+      "line": "Aqua Line",
+      "walkMinutes": 4,
+      "walkMetres": 210
+    }
+  ],
+  "maps": {
+    "applePlaceID": "I97FFC260B1E04AE7",
+    "googlePlaceID": "ChIJL_y2PJvBwjsR5NZ3mfAd6ls"
+  },
+  "mustTry": { "en": "Misal" },
+  "priceBand": 1,
+  "lastVerified": "2026-12-30"
+}

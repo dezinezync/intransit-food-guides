@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../../../schema/place.schema.json",
+  "name": "Bhadait Misal",
+  "area": { "en": "Erandwane" },
+  "coordinate": { "latitude": 18.51008, "longitude": 73.83315 },
+  "stations": [
+    {
+      "name": "Garware College",
+      "line": "Aqua Line",
+      "walkMinutes": 9,
+      "walkMetres": 550
+    }
+  ],
+  "maps": {
+    "applePlaceID": "IC4F8434C80858784",
+    "googlePlaceID": "ChIJud2l7dy_wjsRceOeycWH1Zc"
+  },
+  "mustTry": { "en": "Misal" },
+  "priceBand": 1,
+  "lastVerified": "2026-12-30"
+}

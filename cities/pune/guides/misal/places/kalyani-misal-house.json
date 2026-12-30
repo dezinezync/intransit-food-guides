@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../../../schema/place.schema.json",
+  "name": "Kalyani Misal House",
+  "area": {
+    "en": "Kasarwadi"
+  },
+  "coordinate": {
+    "latitude": 18.6027,
+    "longitude": 73.82417
+  },
+  "stations": [
+    {
+      "name": "Kasarwadi",
+      "line": "Purple Line",
+      "walkMinutes": 9,
+      "walkMetres": 600
+    }
+  ],
+  "maps": {
+    "googlePlaceID": "ChIJNUZLOdO5wjsR9zbgxnQ7nao"
+  },
+  "mustTry": {
+    "en": "Misal"
+  },
+  "priceBand": 1,
+  "lastVerified": "2026-12-30"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../../../schema/place.schema.json",
+  "name": "Vrindavan Bhuvan",
+  "area": { "en": "Dapodi" },
+  "coordinate": { "latitude": 18.58465, "longitude": 73.83313 },
+  "stations": [
+    {
+      "name": "Dapodi",
+      "line": "Purple Line",
+      "walkMinutes": 5,
+      "walkMetres": 290
+    }
+  ],
+  "maps": {
+    "applePlaceID": "I72C39F5E37D15D7",
+    "googlePlaceID": "ChIJt9xMQ5O5wjsRCMYlHhegJzM"
+  },
+  "mustTry": { "en": "Misal" },
+  "priceBand": 1,
+  "lastVerified": "2026-12-30"
+}

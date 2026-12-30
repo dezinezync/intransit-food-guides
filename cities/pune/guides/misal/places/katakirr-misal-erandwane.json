@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../../../schema/place.schema.json",
+  "name": "Katakirr Misal",
+  "area": { "en": "Erandwane" },
+  "coordinate": { "latitude": 18.51126, "longitude": 73.83375 },
+  "stations": [
+    {
+      "name": "Garware College",
+      "line": "Aqua Line",
+      "walkMinutes": 8,
+      "walkMetres": 550
+    }
+  ],
+  "maps": {
+    "applePlaceID": "I5C8F18F43F33508A",
+    "googlePlaceID": "ChIJnRujgY6_wjsRbpTOyoPsgIA"
+  },
+  "mustTry": { "en": "Misal" },
+  "priceBand": 1,
+  "lastVerified": "2026-12-30"
+}

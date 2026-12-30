@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../../../schema/place.schema.json",
+  "name": "Guru Misal",
+  "localName": "गुरु मिसळ",
+  "area": { "en": "Deccan" },
+  "coordinate": { "latitude": 18.52167, "longitude": 73.84693 },
+  "stations": [
+    {
+      "name": "Chhatrapati Sambhaji Udyan",
+      "line": "Aqua Line",
+      "walkMinutes": 4,
+      "walkMetres": 280
+    }
+  ],
+  "maps": {
+    "applePlaceID": "IB3BF689ADE989D1F",
+    "googlePlaceID": "ChIJ8VAMv2LBwjsRsr4DmXv6fTo"
+  },
+  "mustTry": { "en": "Misal" },
+  "priceBand": 1,
+  "lastVerified": "2026-12-30"
+}

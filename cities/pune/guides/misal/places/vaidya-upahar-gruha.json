@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../../../schema/place.schema.json",
+  "name": "Vaidya Upahar Gruha",
+  "area": {
+    "en": "Budhwar Peth"
+  },
+  "coordinate": {
+    "latitude": 18.51797,
+    "longitude": 73.85936
+  },
+  "stations": [
+    {
+      "name": "Kasba Peth",
+      "line": "Purple Line",
+      "walkMinutes": 8,
+      "walkMetres": 550
+    }
+  ],
+  "maps": {
+    "applePlaceID": "I3BC6A3ECC1A91287",
+    "googlePlaceID": "ChIJ8dJwU2_AwjsRHvfJ5hKL5JU"
+  },
+  "mustTry": {
+    "en": "Misal"
+  },
+  "priceBand": 1,
+  "lastVerified": "2026-12-30"
+}

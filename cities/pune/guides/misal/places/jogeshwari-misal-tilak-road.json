@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../../../schema/place.schema.json",
+  "name": "Jogeshwari Misal",
+  "area": { "en": "Tilak Road" },
+  "coordinate": { "latitude": 18.50389, "longitude": 73.85655 },
+  "stations": [
+    {
+      "name": "Swargate",
+      "line": "Purple Line",
+      "walkMinutes": 11,
+      "walkMetres": 750
+    }
+  ],
+  "maps": {
+    "googlePlaceID": "ChIJSa5x11vBwjsRcOlkSZZzYTc"
+  },
+  "mustTry": { "en": "Misal" },
+  "priceBand": 1,
+  "lastVerified": "2026-12-30"
+}
